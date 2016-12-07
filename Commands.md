@@ -5,7 +5,7 @@ Welcome to the **RatCaveNetwork** commands page!
 * between ( ) = required
 * between [ ] = optional
 
-## Global Commands [top](#commands)
+## Global Commands ([top](#commands))
 | Global Commands | Command explanation | Aliases | Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /help (menu) [page] | Displays the help menu    | - | default |
