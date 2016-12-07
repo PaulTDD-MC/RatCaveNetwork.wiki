@@ -40,4 +40,4 @@ Welcome to the **RatCaveNetwork** commands page!
 | /clientstats online | Show the versions of all online players | cs online | Admin |
 | /clientstats player (player) | Show the version of the given player | cs player | Admin
 
-## Permissions [(top)](#Commands)
+## Permissions [(top)](#commands)
