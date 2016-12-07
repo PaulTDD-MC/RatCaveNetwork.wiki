@@ -1,7 +1,8 @@
 Welcome to the **RatCaveNetwork** commands page!
-* Global Commands
 
 ## Commands
+* [Global Commands](#global-commands-top)
+
 * between ( ) = required
 * between [ ] = optional
 
