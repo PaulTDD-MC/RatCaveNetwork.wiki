@@ -73,7 +73,7 @@ Welcome to the **RatCaveNetwork** commands page!
 | /pex user (user) group set (group) [world] [time] | Set the group for the (user) |
 | /pex user (user) group remove (group) [world] | Remove the group from (user) |
 
-### Group commands
+### Group commands [(top)](#commands)
 | Command | Command description |
 | :---: | :---: |
 | /pex default group [world] | List the default groups for the specefied world. If world is not specefied, global default group. |
