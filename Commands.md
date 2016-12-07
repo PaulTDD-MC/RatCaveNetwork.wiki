@@ -2,6 +2,11 @@ Welcome to the **RatCaveNetwork** commands page!
 
 ## Commands
 * [Global Commands](#global-commands-top)
+* [Staff Commands](#staff-commands-top)
+* [Permission Commands](#permissions)
+
+
+***
 
 * between ( ) = required
 * between [ ] = optional
