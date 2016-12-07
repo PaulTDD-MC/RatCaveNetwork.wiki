@@ -4,6 +4,9 @@ Welcome to the **RatCaveNetwork** commands page!
 * [Global Commands](#global-commands-top)
 * [Staff Commands](#staff-commands-top)
 * [Permission Commands](#permissions-top)
+ * [Utility Commands](#utility-commands-top)
+ * [User Commands](#user-commands-top)
+ * [Group Commands](#group-commands-top)
 
 
 ***
