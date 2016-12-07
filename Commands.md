@@ -5,7 +5,7 @@ Welcome to the **RatCaveNetwork** commands page!
 * between ( ) = required
 * between [ ] = optional
 
-## Global Commands [top](#commands)
+## Global Commands [(top)](#commands)
 | Global Commands | Command explanation | Aliases | Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /help (menu) [page] | Displays the help menu    | - | default |
@@ -15,7 +15,7 @@ Welcome to the **RatCaveNetwork** commands page!
 | /friend | The main friends command  | f, friends |default |
 | /party | The main parties command  | p |default |
 
-## Staff Commands [top](#commands)
+## Staff Commands [(top)](#commands)
 | Staff Commands | Command explanation | Aliases | Minimum Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /staffchat (text) | Chat in staff chat | sc | Builder |
