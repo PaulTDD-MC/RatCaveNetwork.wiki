@@ -1,8 +1,11 @@
 Welcome to the **RatCaveNetwork** commands page!
+* Global Commands
 
+## Commands
 * between ( ) = required
 * between [ ] = optional
 
+## Global Commands [top](#commands)
 | Global Commands | Command explanation | Aliases | Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /help (menu) [page] | Displays the help menu    | - | default |
@@ -12,7 +15,7 @@ Welcome to the **RatCaveNetwork** commands page!
 | /friend | The main friends command  | f, friends |default |
 | /party | The main parties command  | p |default |
 
-
+## Staff Commands ([top](#commands))
 | Staff Commands | Command explanation | Aliases | Minimum Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /staffchat (text) | Chat in staff chat | sc | Builder |
@@ -37,5 +40,4 @@ Welcome to the **RatCaveNetwork** commands page!
 | /clientstats online | Show the versions of all online players | cs online | Admin |
 | /clientstats player (player) | Show the version of the given player | cs player | Admin
 
-
-* [Permissions](https://github.com/PaulTDD-MC/RatCaveNetwork/wiki/Permissions)
+## Permissions ([top](#commands))
