@@ -189,8 +189,8 @@ D = down,
 | //fixlava (range) | Flatten all lava in (range) | Builder / Admin |
 | //fixwater (range) | Flatten all water in (range) | Builder / Admin |
 | //flip [direction] | Flip the content of the clipboard | Builder / Admin |
-| //forest [[type]](#world-edit-woodtype-top) | Make a forest within the region, default is oak | Builder / Admin |
-| /forestgen (range) [[type]](#world-edit-woodtype-top) | Generate a forest with the [type] | Builder / Admin |
+| //forest [(type)](#world-edit-woodtype-top) | Make a forest within the region, default is oak | Builder / Admin |
+| /forestgen (range) [(type)](#world-edit-woodtype-top) | Generate a forest with the [type] | Builder / Admin |
 | //green (range) | Green the area for (range) | Builder / Admin |
 | //hcyl (block) (range) [hight] | Create a hallow cylinder with (block) and (range), [hight] | Builder / Admin |
 | //hollow | Hollows out the object contained in this selection | Builder / Admin |
@@ -204,11 +204,46 @@ D = down,
 | //mat, //material | Set the brush material | Builder / Admin |
 | //move (range) | Move the selected area by (range) | Builder / Admin |
 | //naturlize | Set 3 blocks of grass on top off al blocks in your selection | Builder / Admin |
+| //none | Remove a bound tool from your current item | Builder / Admin |
+| //outset (radius) | Expand selected area by (radius) in all directions | Builder / Admin |
+| //overlay (block) | Put (block) on top of your selection | Builder / Admin |
+| //paste | paste the clipboard's contents | Builder / Admin |
+| //pos1 | Set position 1 to your current location | Builder / Admin |
+| //pos2 | Set position 2 to your current location | Builder / Admin |
+| //pumpkins | Generate pumpkin patches | Builder / Admin |
+| //pyramid (block) (radius) | Generate a pyramid with (block) and (range) | Builder / Admin |
+| //range (radius) | Set your brush's radius | Builder / Admin |
+| //redo (times) [player] | Redo your last action | Builder / Admin |
+| //regen | Regenerate the content of the selection | Builder / Admin |
+| //removeabove | Remove all blocks above you | Builder / Admin |
+| //removebelow | Remove all blocks below you | Builder / Admin |
+| //removenear (block) [radius] | Remove (block) near you for [radius], if radius is not inserted, default is 50 | Builder / Admin |
+| //repl (block) | Block replacer tool | Builder / Admin |
+| //replace (block) [to-block] | Replace all blocks in the selection | Builder / Admin |
+| //replacenear (radius) (from-block) (to-block) | Replace (from-block) to (to-block) in (radius) | Builder / Admin |
+| //rotate (degrees) | Rotate the clipboard by (degrees) (clockwise) | Builder / Admin |
+| //save | Save a schematic from your clipboard | Builder / Admin |
+| //schematic | Schematic command fro saving/loading areas | Builder / Admin |
+| //sel [(type)](#world-edit-selection-type-top) | Select your region selector | Builder / Admin |
+| //set (block) | Set all blocks within selection | Builder / Admin |
+| //size (radius) | Set the brush size | Builder / Admin |
+| //smooth (radius) | Smooth the elevation in the selection | Builder / Admin |
+| //snow (radius) | Simulate snow in (radius) | Builder / Admin |
+| //sphere (block) (radius) | Generate a filled sphere with (block) for (radius) | Builder / Admin |
+| //stack (amount) [direction] | Repeat the content of the selection for (amount) times | Builder / Admin |
+| //thaw | Make snow disapear on top of your selection | Builder / Admin |
+| //thru | Pass through walls | Builder / Admin |
+| /toggleeditwand | Toggle worldedit wand | Builder / Admin |
+| //tool [(tool)](#world-edit-tool-type-top) | Bind functions to held item | Builder / Admin |
+| //tree [(type)](#world-edit-woodtype-top) | Tree generator tool | Builder / Admin |
+| //undo (amount) | Undo the last action (amount) times | Builder / Admin |
+| //unstuck | Escape from being stuck in a block | Builder / Admin |
+| //up (amount) | Go up (amount) times, place a glass block under you | Builder / Admin |
+| //walls (block) | Build the four sides of the selection | Builder / Admin |
+| //wand | Get the wand object | Builder / Admin |
+| 
 
-/worldedit help 9
-
-
-###World Edit Woodtype [(top)](#)
+###World Edit Woodtype [(top)](#commands)
 * oak (Oak Wood)
 * redwood (Spruce Wood)
 * birch (Birch Wood)
@@ -217,3 +252,23 @@ D = down,
 * acacia (Acacia Wood)
 * red_mushroom (Red Mushroom)
 * brown_mushroom (Brown Mushroom)
+
+###World Edit Selection Type [(top)](#commands)
+* cuboid (Select two corners of a cuboid)
+* extend (Fast cuboid selection mode)
+* poly (Select a 2D polygon with height)
+* ellipsoid (Select an ellipsoid)
+* sphere (Select a sphere)
+* cyl (Select a cylinder)
+* convex (Select a convex polyhedral)
+
+###World Edit Tool Type [(top)](#commands)
+* cycler (Block data cycler tool)
+* deltree (Floating tree remover tool)
+* farwand (Wand at a distance tool)
+* floodfill (Flood fill tool)
+* info (Block information tool)
+* lrbuild (Long-range building tool)
+* none (Unbind a bound tool from your current item)
+* repl (Block replacer tool)
+* tree (Tree generator tool)
