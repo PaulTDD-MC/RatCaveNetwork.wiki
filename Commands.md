@@ -152,12 +152,12 @@ Welcome to the **RatCaveNetwork** commands page!
 
 ## World Edit [(top)](#commands)
 [direction] explanation:
-N = north
-E = easth
-S = south
-W = west
-U = up
-D = down
+N = north,
+E = easth,
+S = south,
+W = west,
+U = up,
+D = down,
 
 | World Edit Commands | Command description | Minimum Rank |
 | :---: | :---: | :---: |
