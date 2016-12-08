@@ -161,26 +161,59 @@ D = down,
 
 | World Edit Commands | Command description | Minimum Rank |
 | :---: | :---: | :---: |
-| //wand | Obtain a wooden axe | Builder / Admin |
-| //set id/name [params] | Set blocks to the selected location, (define multiple blocks with comma-listed | Builder / Admin |
-| //pos1 | Set pos1 to your current location | Builder / Admin |
-| //pos2 | Set pos2 to your current location | Builder / Admin |
-| //hpos1 | Set pos1 to the place you are looking at | Builder / Admin |
-| //hpos2 | Set pos2 to the place you are looking at | Builder / Admin |
-| //replace (id1) [id2] | Replace to id1, or if inserted, replace id1 to id2 | Builder / Admin |
-| //expand (range) [direction] [params] | Expand the selected area with the (range), if [direction] is not inserted, to the place you are looking at | Builder / Admin |
-| //stack (range) [direction] [params] | Stack the selected area with the (range), if [direction] is not inserted, to the place you are looking at | Builder / Admin |
-| //move (range) [direction] [params] | Move your selected area | Builder / Admin |
-| //walls (block) [params] | Make walls (outerline of selection) to the (block) inserted | Builder / Admin | 
-| //drain (radius) | Remove all water/lava in (radius) | Builder / Admin |
-| //ex (radius) | Remove all fire in (radius) | Builder / Admin |
-| //fixwater (range) | Flatten all water in (radius) | Builder / Admin |
-| //fixlava (range) | Flatten all lava in (radius) | Builder / Admin |
-| //removenear (block) (radius) | Remove the (block) in (radius) | Builder / Admin |
-| //snow (range) | Make snow appear in (range) | Builder / Admin |
-| //sphere (block) (range) | Make a sphere with (block) and (range) | Builder / Admin |
-| //hsphere (block) (range) | Make a hallow sphere with (block) and (range) | Builder / Admin |
-| //copy | Copy the selected area to the clipboard | Builder / Admin |
-| //paste | Paste the clipboard to your current | Builder / Admin |
-| //rotate (degrees) | Rotate the clipboard with (degrees) | Builder / Admin |
-| //schematic (delete, list, load, save) | Use schematics | Builder / Admin |
+| /ascend | Go up a floor | Builder / Admin |
+| /brush (sub-brush) | Brushes | Builder / Admin |
+| /butcher [range] | Kill all animals/mobs in [range] | Builder / Admin |
+| //calc (calculation) | Calculate ingame | Builder / Admin |
+| /ceil | Go to the celing | Builder / Admin |
+| //center | Go to the center of your selection | Builder / Admin |
+| //chuck | Select your current chunk | Builder / Admin |
+| /chunkinfo | Get info about the chunk you are in | Builder / Admin |
+| /clearclipboard | Clear your clipboard | Builder / Admin |
+| //clearhistory | Clear your history | Builder / Admin |
+| //contract (range) (blocks) [direction] | Contract blocks from your selection | Builder / Admin |
+| //copy | Copy the selection to the clipboard | Builder / Admin |
+| //count (block) | Count the (block) in your selection | Builder / Admin |
+| //cut | Cut the selection to the clipboard | Builder / Admin |
+| /cycler | Tool to cycle through blockdata | Builder / Admin |
+| //cyl (block) (cylinder) | Generate a cylinder with (block) and (range) | Builder / Admin |
+| /deltree | Remove floating trees tool | Builder / Admin |
+| /descend | Go down a floor | Builder / Admin |
+| //distr | Display all block data for the selected area | Builder / Admin |
+| //drain (range) | Remove all water/lava in (range) | Builder / Admin |
+| //ex (range) | Extinguish all fire in (range) | Builder / Admin |
+| //expand (range) [direction] | Expand the selection by (range), and if inserted into [direction]. Otherwise in the direction you are looking to | Builder / Admin | 
+| //faces (block) | Build the walls, floor and ceiling of the selection with (block) | Builder / Admin |
+| /farwand | Wand at a distance tool | Builder / Admin |
+| //fill (block) (radius) [depth] | Fill till walls with (blocks) and for (range). If inserted also [depth} (down) | Builder / Admin |
+| //fixlava (range) | Flatten all lava in (range) | Builder / Admin |
+| //fixwater (range) | Flatten all water in (range) | Builder / Admin |
+| //flip [direction] | Flip the content of the clipboard | Builder / Admin |
+| //forest [[type]](#world-edit-woodtype-top) | Make a forest within the region, default is oak | Builder / Admin |
+| /forestgen (range) [[type]](#world-edit-woodtype-top) | Generate a forest with the [type] | Builder / Admin |
+| //green (range) | Green the area for (range) | Builder / Admin |
+| //hcyl (block) (range) [hight] | Create a hallow cylinder with (block) and (range), [hight] | Builder / Admin |
+| //hollow | Hollows out the object contained in this selection | Builder / Admin |
+| //hpos1 | Set position 1 to targeted block | Builder / Admin |
+| //hpos2 | Set position 2 to targeted block | Builder / Admin |
+| //hpyramid (block) (range) | Create a hallow pyramid with (block) and (range) | Builder / Admin |
+| //hsphere (block) (range) | Create a hallow sphere with (block) and (range) | Builder / Admin |
+| /jump, /jumpto | Jump to the block you are looking at | Builder / Admin |
+| //load | Load a schematic into your clipboard | Builder / Admin |
+| //mask | Set the brush mask | Builder / Admin |
+| //mat, //material | Set the brush material | Builder / Admin |
+| //move (range) | Move the selected area by (range) | Builder / Admin |
+| //naturlize | Set 3 blocks of grass on top off al blocks in your selection | Builder / Admin |
+
+/worldedit help 9
+
+
+###World Edit Woodtype [(top)](#)
+* oak (Oak Wood)
+* redwood (Spruce Wood)
+* birch (Birch Wood)
+* jungle (Jungle Wood)
+* darkoak (Dark Oak Wood)
+* acacia (Acacia Wood)
+* red_mushroom (Red Mushroom)
+* brown_mushroom (Brown Mushroom)
