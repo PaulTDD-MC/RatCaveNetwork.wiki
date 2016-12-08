@@ -150,5 +150,37 @@ Welcome to the **RatCaveNetwork** commands page!
 | /coreprotect near | Perform a lookup wiht a radius of 5 | - | Admin |
 | /coreprotect undo | Revert a rollback/restore via the opposite action | - | Admin |
 
-### World Edit [(top)](#commands)
+## World Edit [(top)](#commands)
+[direction] explanation:
+N = north
+E = easth
+S = south
+W = west
+U = up
+D = down
 
+| World Edit Commands | Command description | Minimum Rank |
+| :---: | :---: | :---: |
+| //wand | Obtain a wooden axe | Builder / Admin |
+| //set id/name [params] | Set blocks to the selected location, (define multiple blocks with comma-listed | Builder / Admin |
+| //pos1 | Set pos1 to your current location | Builder / Admin |
+| //pos2 | Set pos2 to your current location | Builder / Admin |
+| //hpos1 | Set pos1 to the place you are looking at | Builder / Admin |
+| //hpos2 | Set pos2 to the place you are looking at | Builder / Admin |
+| //replace (id1) [id2] | Replace to id1, or if inserted, replace id1 to id2 | Builder / Admin |
+| //expand (range) [direction] [params] | Expand the selected area with the (range), if [direction] is not inserted, to the place you are looking at | Builder / Admin |
+| //stack (range) [direction] [params] | Stack the selected area with the (range), if [direction] is not inserted, to the place you are looking at | Builder / Admin |
+| //move (range) [direction] [params] | Move your selected area | Builder / Admin |
+| //walls (block) [params] | Make walls (outerline of selection) to the (block) inserted | Builder / Admin | 
+| //drain (radius) | Remove all water/lava in (radius) | Builder / Admin |
+| //ex (radius) | Remove all fire in (radius) | Builder / Admin |
+| //fixwater (range) | Flatten all water in (radius) | Builder / Admin |
+| //fixlava (range) | Flatten all lava in (radius) | Builder / Admin |
+| //removenear (block) (radius) | Remove the (block) in (radius) | Builder / Admin |
+| //snow (range) | Make snow appear in (range) | Builder / Admin |
+| //sphere (block) (range) | Make a sphere with (block) and (range) | Builder / Admin |
+| //hsphere (block) (range) | Make a hallow sphere with (block) and (range) | Builder / Admin |
+| //copy | Copy the selected area to the clipboard | Builder / Admin |
+| //paste | Paste the clipboard to your current | Builder / Admin |
+| //rotate (degrees) | Rotate the clipboard with (degrees) | Builder / Admin |
+| //schematic (delete, list, load, save) | Use schematics | Builder / Admin |
