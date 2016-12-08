@@ -7,6 +7,8 @@ Welcome to the **RatCaveNetwork** commands page!
  * [Utility Commands](#utility-commands-top)
  * [User Commands](#user-commands-top)
  * [Group Commands](#group-commands-top)
+* [CoreProtect](#coreprotect-top)
+* [World Edit](#world-edit-top)
 
 
 ***
@@ -15,7 +17,7 @@ Welcome to the **RatCaveNetwork** commands page!
 * between [ ] = optional
 
 ## Global Commands [(top)](#commands)
-| Global Commands | Command explanation | Aliases | Rank |
+| Global Commands | Command description | Aliases | Minimum Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /help (menu) [page] | Displays the help menu    | - | default |
 | /chestparts | Display your amount of chestparts | cp | default |
@@ -25,7 +27,7 @@ Welcome to the **RatCaveNetwork** commands page!
 | /party | The main parties command  | p |default |
 
 ## Staff Commands [(top)](#commands)
-| Staff Commands | Command explanation | Aliases | Minimum Rank |
+| Staff Commands | Command description | Aliases | Minimum Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /staffchat (text) | Chat in staff chat | sc | Builder |
 | /staffchattoggle | Toggle staff chat | sctoggle | Builder |
@@ -52,48 +54,99 @@ Welcome to the **RatCaveNetwork** commands page!
 ## Permissions [(top)](#commands)
 
 ### Utility commands [(top)](#commands)
-| Command | Command description |
-| :---: | :---: |
-| /pex | Display help |
-| /pex user (player) check (permission) | Check if the player has the permission |
-| /pex users cleanup (group) [time] | Removes inactive players from the group. Time is in days (default 30) |
+| Command | Command description | Minimum Rank |
+| :---: | :---: | :---: |
+| /pex | Display help | Admin |
+| /pex user (player) check (permission) | Check if the player has the permission | Admin |
+| /pex users cleanup (group) [time] | Removes inactive players from the group. Time is in days (default 30) | Admin |
 
 ### User commands [(top)](#commands)
-| Command | Command description |
-| :---: | :---: |
-| /pex users list | Lists all users |
-| /pex user (user) | Show the permissions for (user) |
-| /pex user (user) prefix [newprefix] | Get or set the perfix for (user) |
-| /pex user (user) suffix [newsuffix] | Get or set the suffix for (user) |
-| /pex user (user) delete | Remove (user) out of the database |
-| /pex user (user) list [world] | List the permissions for the (user). If specefied in the specific world. |
-| /pex user (user) add (permission) [world] | Add (permission) to (user). If specefied world, only in that specific world.|
-| /pex user (user) remove (permission) [world] | Remove (permission) from (user). If specefied world, only in that specific world. |
-| /pex user (user) timed add (permission) (time) [world] | Add (permission) to (user) for a specefied time. |
-| /pex user (user) timed remove (permission) (time) [world] | Remove (permission) for (user) for a specefied time. |
-| /pex user (user) group list | List al groups for (user) |
-| /pex user (user) group add (group) [world] [time] | Add a group to (user) |
-| /pex user (user) group set (group) [world] [time] | Set the group for the (user) |
-| /pex user (user) group remove (group) [world] | Remove the group from (user) |
+| Command | Command description | Minimum Rank |
+| :---: | :---: | :---: |
+| /pex users list | Lists all users | Admin |
+| /pex user (user) | Show the permissions for (user) | Admin |
+| /pex user (user) prefix [newprefix] | Get or set the perfix for (user) | Admin |
+| /pex user (user) suffix [newsuffix] | Get or set the suffix for (user) | Admin |
+| /pex user (user) delete | Remove (user) out of the database | Admin |
+| /pex user (user) list [world] | List the permissions for the (user). If specefied in the specific world. | Admin |
+| /pex user (user) add (permission) [world] | Add (permission) to (user). If specefied world, only in that specific world.| Admin |
+| /pex user (user) remove (permission) [world] | Remove (permission) from (user). If specefied world, only in that specific world. | Admin |
+| /pex user (user) timed add (permission) (time) [world] | Add (permission) to (user) for a specefied time. | Admin |
+| /pex user (user) timed remove (permission) (time) [world] | Remove (permission) for (user) for a specefied time. | Admin |
+| /pex user (user) group list | List al groups for (user) | Admin |
+| /pex user (user) group add (group) [world] [time] | Add a group to (user) | Admin |
+| /pex user (user) group set (group) [world] [time] | Set the group for the (user) | Admin |
+| /pex user (user) group remove (group) [world] | Remove the group from (user) | Admin |
 
 ### Group commands [(top)](#commands)
-| Command | Command description |
-| :---: | :---: |
-| /pex default group [world] | List the default groups for the specefied world. If world is not specefied, global default group. |
-| /pex set default group (group) (true/false) [world] | Set the default group for the world. If world is not specefied, global. |
-| /pex groups | List all registered groups |
-| /pex group (group) prefix [newprefix] | Get or set the prefix for (group) |
-| /pex group (group) suffix [newsuffix] | Get or set the suffix fro (group) |
-| /pex group (gorup) create [parents] | Create (group). Specefy [parents] to set the groups it inherits from. |
-| /pex group (group) delete | Remove (group) |
-| /pex group (group) parents list | List the partents for (group) |
-| /pex group (group) parents set (parents) | Set the parent(s) for (group). (single or comma-separated list) |
-| /pex group (group) list [world] | List all (group) permissions in [world] |
-| /pex group (group) add (permission) [world] | Add (permission) to (group) |
-| /pex group (group) remove (permission) [world] | Remove (permission) from (group) |
-| /pex group (group) timed add (permission) [time] [world] | Temporarly add (permission) to (group). Default is 30 seconds. |
-| /pex group (group) timed remove (permission) [time] [world] | Temporarly remove (permission) from (group). Default is 30 seconds |
-| /pex group (group) users | List all users in (group) |
-| /pex group (group) user add (user) | Add (user) to (group). (Single or comma-separated list) |
-| /pex group (group) user remove (user) | Remove (user) from (group). (Single or comma-separated list |
+| Command | Command description | MInimum Rank |
+| :---: | :---: | :---: |
+| /pex default group [world] | List the default groups for the specefied world. If world is not specefied, global default group. | Admin |
+| /pex set default group (group) (true/false) [world] | Set the default group for the world. If world is not specefied, global. | Admin |
+| /pex groups | List all registered groups | Admin |
+| /pex group (group) prefix [newprefix] | Get or set the prefix for (group) | Admin |
+| /pex group (group) suffix [newsuffix] | Get or set the suffix fro (group) | Admin |
+| /pex group (gorup) create [parents] | Create (group). Specefy [parents] to set the groups it inherits from. | Admin |
+| /pex group (group) delete | Remove (group) | Admin |
+| /pex group (group) parents list | List the partents for (group) | Admin |
+| /pex group (group) parents set (parents) | Set the parent(s) for (group). (single or comma-separated list) | Admin |
+| /pex group (group) list [world] | List all (group) permissions in [world] | Admin |
+| /pex group (group) add (permission) [world] | Add (permission) to (group) | Admin |
+| /pex group (group) remove (permission) [world] | Remove (permission) from (group) | Admin |
+| /pex group (group) timed add (permission) [time] [world] | Temporarly add (permission) to (group). Default is 30 seconds. | Admin |
+| /pex group (group) timed remove (permission) [time] [world] | Temporarly remove (permission) from (group). Default is 30 seconds | Admin |
+| /pex group (group) users | List all users in (group) | Admin |
+| /pex group (group) user add (user) | Add (user) to (group). (Single or comma-separated list) | Admin |
+| /pex group (group) user remove (user) | Remove (user) from (group). (Single or comma-separated list | Admin |
+
+### CoreProtect [(top)](#commands)
+
+
+Explanation (params):
+- u:(user)
+- t:(time)     
+ - w (weeks)
+ - d (days)
+ - h (hours)
+ - m (minutes)
+ - s (seconds)
+- r:(radius)   
+ - digit (in blocks)
+ - #world (world)
+ - #global (global rollback)
+- a:(action)   
+ - block (placed/broken)
+ - +block (placed blocks) 
+ - -block (broken blocks)
+ - click (interactions)
+ - container (items put/taken in chests e.g.)
+ - +container (items put in chest e.g.)
+ - -container (items taken from chest e.g.)
+ - kill (mobs/animals killed)
+ - chat (messages in chat)
+ - command (commands used)
+ - session (player logins/logouts)
+ - +session (player logins)
+ - -session (player logouts)
+ - username (username changes)
+- b:(block)
+ - digit (block id)
+ - name (block name)
+- e:(exclude)
+ - digit (exclude block id)
+ - name (exclude block name)
+
+| CoreProtect Commands | Command description | Aliases | Minimum Rank |
+| ------------- |:-------:|:-----:|:-----:|
+| /coreprotect | Main CoreProtect command | co, core | Admin |
+| /coreprotect help | Display a list of commands | - | Admin |
+| /coreprotect inspect | Toggle the inspector | i | Admin |
+| /coreprotect rollback (params) | Rollback block data | - | Admin |
+| /coreprotect restore (params) | Restore block data | - | Admin |
+| /coreprotect lookup (params) | Advanced data lookup | - | Admin |
+| /coreprotect purge (params) | Delete old data | - | Admin |
+| /coreprotect near | Perform a lookup wiht a radius of 5 | - | Admin |
+| /coreprotect undo | Revert a rollback/restore via the opposite action | - | Admin |
+
+### World Edit [(top)](#commands)
 
