@@ -8,6 +8,8 @@ Welcome to the **RatCaveNetwork** commands page!
  * [User Commands](#user-commands-top)
  * [Group Commands](#group-commands-top)
 * [CoreProtect](#coreprotect-top)
+ * [Params explanation](#explanation-params-top)
+ * [Commands](#coreprotect-commands-top)
 * [World Edit](#world-edit-top)
 
 
@@ -99,10 +101,9 @@ Welcome to the **RatCaveNetwork** commands page!
 | /pex group (group) user add (user) | Add (user) to (group). (Single or comma-separated list) | Admin |
 | /pex group (group) user remove (user) | Remove (user) from (group). (Single or comma-separated list | Admin |
 
-### CoreProtect [(top)](#commands)
+## CoreProtect [(top)](#commands)
 
-
-Explanation (params):
+### Explanation (params) [(top)](#commands)
 - u:(user)
 - t:(time)     
  - w (weeks)
@@ -136,6 +137,7 @@ Explanation (params):
  - digit (exclude block id)
  - name (exclude block name)
 
+## CoreProtect Commands [(top)](#commands)
 | CoreProtect Commands | Command description | Aliases | Minimum Rank |
 | ------------- |:-------:|:-----:|:-----:|
 | /coreprotect | Main CoreProtect command | co, core | Admin |
